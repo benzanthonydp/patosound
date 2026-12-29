@@ -1,8 +1,8 @@
 {
-  "version": "1.2.3",
+  "version": "1.2.4",
   "apk": "https://benzanthonydp.github.io/patosound/patosound.apk",
   "shellMin": 7,
-  "apkSha": "db42deaae84ff1eb2bd4641f741b348513d7a0642ee9b0670c96ff4f1d5649d1",
+  "apkSha": "90004eaf9ede7cd80080759ea7e06d366980ec78ec447dc0a86d1418b8def16d",
   "ota": "https://benzanthonydp.github.io/patosound/pato.bin",
-  "otaSha": "6d41d0f424fdc49b73c859163a13f66535875f334a9f3cf1645cef252dd31770"
+  "otaSha": "efe4ab9227ef5aebfba7790b7206c2c8cde8c27763fb5e5e64f0424200bebef0"
 }
